@@ -1,6 +1,4 @@
-# 22zkt.github.io
 
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -60,7 +58,7 @@ button {
     <div id="opening">
         <div class="envelope">💌</div>
         <h2>You have a letter.</h2>
-        <button onclick="openLetter()">Open Letter</button>
+        <button onclick="openLetter()">open </button>
     </div>
 
     <div class="letter" id="letter">
