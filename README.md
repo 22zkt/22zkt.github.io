@@ -68,7 +68,7 @@ button {
 
     <div id="opening">
         <div class="envelope">💌</div>
-        <h2 style="color:white;">You have a letter.</h2>
+        <h2 style="color:white;">MERRY CHRISTMAS</h2>
         <button onclick="openLetter()">open</button>
     </div>
 
