@@ -1,6 +1,4 @@
 
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,8 +7,12 @@
 <title>h.</title>
 
 <style>
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background: #000000;
+    background-color: #000000 !important;
     font-family: Georgia, serif;
     display: flex;
     justify-content: center;
@@ -43,13 +45,18 @@ button {
 
 .letter {
     display: none;
-    background: #ffffff;
+    background: white;
     color: #333333;
     padding: 30px;
     margin-top: 20px;
     text-align: left;
     line-height: 1.8;
     border-radius: 5px;
+}
+
+.letter h2 {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
 }
 
 </style>
@@ -66,6 +73,7 @@ button {
     </div>
 
     <div class="letter" id="letter">
+
         <h2>Dear You,</h2>
 
         <p>
@@ -84,6 +92,7 @@ button {
         Sincerely yours,<br>
         Kate
         </p>
+
     </div>
 
 </div>
