@@ -1,5 +1,6 @@
 
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +10,7 @@
 
 <style>
 body {
-    background: #f5eee8;
+    background: #000000;
     font-family: Georgia, serif;
     display: flex;
     justify-content: center;
@@ -42,7 +43,8 @@ button {
 
 .letter {
     display: none;
-    background: white;
+    background: #ffffff;
+    color: #333333;
     padding: 30px;
     margin-top: 20px;
     text-align: left;
@@ -59,7 +61,7 @@ button {
 
     <div id="opening">
         <div class="envelope">💌</div>
-        <h2>You have a letter.</h2>
+        <h2 style="color:white;">You have a letter.</h2>
         <button onclick="openLetter()">open</button>
     </div>
 
